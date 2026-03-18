@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anti-Gravity Beauty | Defy Gravity. Define Beauty.</title>
+    <meta name="description" content="A futuristic beauty brand focusing on lifting, rejuvenation, and age-defying skincare products.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Anti-Gravity Beauty</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#technology">Technology</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact" class="btn btn-outline">Shop Now</a></li>
+        </ul>
+        <button class="dark-mode-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+            <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg id="sun-icon" class="hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+    </nav>
+
+    <!-- Particles container -->
+    <div id="particles"></div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content fade-in">
+            <h1>Defy Gravity.<br><span class="highlight">Define Beauty.</span></h1>
+            <p>Experience the future of lifting and rejuvenation with our age-defying, levitating skincare technology.</p>
+            <a href="#products" class="btn btn-primary">Discover the Secret</a>
+        </div>
+        <div class="hero-visual fade-in-up">
+            <div class="levitating-wrapper">
+                <div class="glow-orb"></div>
+                <img src="images/floating_serum.png" alt="Floating Serum" class="floating-img floating-hero">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-text scroll-reveal">
+                <h2>The Anti-Gravity Concept</h2>
+                <p>We believe that beauty shouldn't be weighed down. Our revolutionary "anti-gravity" formula targets sagging skin and fine lines by utilizing micro-lifting spheres that provide an instant firming effect, keeping your skin continuously rejuvenated.</p>
+                <ul class="features-list">
+                    <li><span>✦</span> Cellular Lifting Matrix</li>
+                    <li><span>✦</span> Age-Defying Peptides</li>
+                    <li><span>✦</span> Weightless Hydration</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <h2 class="section-title scroll-reveal">Our Gravity-Defying Collection</h2>
+        <div class="products-grid scroll-reveal">
+            <!-- Product 1 -->
+            <div class="product-card glass">
+                <div class="card-img-wrapper">
+                    <img src="images/floating_serum.png" alt="Lifting Serum" class="hover-float">
+                </div>
+                <h3>Aero Lifting Serum</h3>
+                <p>Instantly tightens and lifts the skin with our weightless peptide complex.</p>
+                <div class="price">$120</div>
+                <button class="btn btn-primary">Add to Cart</button>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card glass">
+                <div class="card-img-wrapper">
+                    <img src="images/firming_cream.png" alt="Firming Cream" class="hover-float-delay">
+                </div>
+                <h3>Celestial Firming Cream</h3>
+                <p>A rich yet airy cream that restores elasticity overnight.</p>
+                <div class="price">$145</div>
+                <button class="btn btn-primary">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section id="technology" class="technology">
+        <div class="tech-content scroll-reveal">
+            <h2>The Science of Rejuvenation</h2>
+            <p>Our formulas are engineered using low-gravity botanical extracts and cutting-edge nano-encapsulation to penetrate deep into the dermis.</p>
+            <div class="stats">
+                <div class="stat-item glass">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Noticeable Firming</div>
+                </div>
+                <div class="stat-item glass">
+                    <div class="stat-number">24h</div>
+                    <div class="stat-label">Continuous Lifting</div>
+                </div>
+            </div>
+        </div>
+        <div class="tech-visual scroll-reveal">
+            <img src="images/science_abstract.png" alt="Science of Rejuvenation" class="tech-img">
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <h2 class="section-title scroll-reveal">What Our Clients Say</h2>
+        <div class="testimonial-grid scroll-reveal">
+            <div class="testimonial-card glass">
+                <div class="quote">"It literally feels like my face has been lifted. The Aero Serum is pure magic."</div>
+                <div class="author">- Sarah M.</div>
+            </div>
+            <div class="testimonial-card glass">
+                <div class="quote">"I've never used a cream so light yet so incredibly effective. Gravity truly defied."</div>
+                <div class="author">- Elena R.</div>
+            </div>
+            <div class="testimonial-card glass">
+                <div class="quote">"The glowing, youthful results are instant. Incredible technology."</div>
+                <div class="author">- Michelle K.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="footer">
+        <div class="footer-content glass">
+            <h2>Ready to Defy Gravity?</h2>
+            <p>Join our newsletter for exclusive access to new levitating formulas.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+            <div class="footer-links">
+                <a href="#">Shop</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+                <a href="#">Terms</a>
+            </div>
+            <p class="copyright">© 2026 Anti-Gravity Beauty. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
